@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  /* If you see a “multiple lockfiles” warning, run `npm run dev` from the `web` folder. */
 };
 
 export default nextConfig;
